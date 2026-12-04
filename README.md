@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Hospitality, Food & Events by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/hospitality-events/](https://lancasteragentic.github.io/hospitality-events/) and live at [https://universalmcp.app/category/hospitality-and-food](https://universalmcp.app/category/hospitality-and-food):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Restaurant POS, Kitchen & Food Service](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/industries/restaurant-pos-mcp-servers.md)** | 553 | [Docs Page](https://lancasteragentic.github.io/hospitality-events/restaurant-pos/) |
+| **[Hotel PMS, Resorts & Lodging Operations](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/industries/hotel-pms-mcp-servers.md)** | 565 | [Docs Page](https://lancasteragentic.github.io/hospitality-events/hotel-pms/) |
+| **[Short-Term & Vacation Rental Management (STR)](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/industries/short-term-vacation-rentals-mcp-servers.md)** | 137 | [Docs Page](https://lancasteragentic.github.io/hospitality-events/short-term-vacation-rentals/) |
+| **[Event Ticketing, Conferences & Venues](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/industries/event-ticketing-registration-mcp-servers.md)** | 287 | [Docs Page](https://lancasteragentic.github.io/hospitality-events/event-ticketing-registration/) |
+| **[Catering, Banquets & Wedding Venues](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/industries/catering-banquet-venues-mcp-servers.md)** | 153 | [Docs Page](https://lancasteragentic.github.io/hospitality-events/catering-banquet-venues/) |
+| **[Bars, Breweries, Wineries & Tasting Rooms](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/industries/bars-breweries-wineries-mcp-servers.md)** | 99 | [Docs Page](https://lancasteragentic.github.io/hospitality-events/bars-breweries-wineries/) |
+| **[Golf Courses, Country Clubs & Recreation](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/industries/golf-club-recreation-mcp-servers.md)** | 111 | [Docs Page](https://lancasteragentic.github.io/hospitality-events/golf-club-recreation/) |
+| **[Travel Agencies, Tours & Activity Operators](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/industries/travel-agency-tour-operators-mcp-servers.md)** | 891 | [Docs Page](https://lancasteragentic.github.io/hospitality-events/travel-agency-tour-operators/) |
+| **[Spas, Salons, Barbershops & Medspas](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/industries/spa-salon-booking-mcp-servers.md)** | 323 | [Docs Page](https://lancasteragentic.github.io/hospitality-events/spa-salon-booking/) |
+| **[Gyms, Fitness Studios & Martial Arts](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/industries/fitness-gym-studios-mcp-servers.md)** | 1,011 | [Docs Page](https://lancasteragentic.github.io/hospitality-events/fitness-gym-studios/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Hospitality & Events Software Integrations
 
 | Software | Category | Description | Connect |

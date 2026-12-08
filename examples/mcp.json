@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "universalmcp": {
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "cvent": {
+      "url": "https://api.universalmcp.app/mcp/cvent"
+    },
+    "mindbody": {
+      "url": "https://api.universalmcp.app/mcp/mindbody"
+    },
+    "sevenrooms": {
+      "url": "https://api.universalmcp.app/mcp/sevenrooms"
+    }
+  }
+}

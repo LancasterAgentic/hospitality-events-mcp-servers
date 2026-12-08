@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "cvent": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/cvent"
+    },
+    "mindbody": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/mindbody"
+    },
+    "sevenrooms": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/sevenrooms"
+    }
+  }
+}

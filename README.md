@@ -5,6 +5,7 @@
 [![Pricing: 100% Free](https://img.shields.io/badge/Pricing-100%25%20Free-16a34a)](https://universalmcp.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/LICENSE)
 
+> Universal MCP (by Lancaster Agentic LLC) connects hospitality & events software to ChatGPT, Claude, Gemini, and Copilot so teams can check reservations and occupancy, search event registrations, review folios, and track sales with per-user read-only defaults, optional writes, and zero stored business records.
 Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **1,702 hotel PMS, restaurant POS, event ticketing, booking, and travel software** over stateless remote Streamable HTTP MCP.
 
 Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087** deduped software tools), **100% Free** for individuals and teams with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
@@ -14,7 +15,7 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087
 - **Flagship Multi-Software Hub Endpoint:** `https://api.universalmcp.app/mcp`
 - **Dedicated Per-Software Endpoints:** `https://api.universalmcp.app/mcp/<slug>`
 - **Machine-Readable Catalog:** [`catalog.json`](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/catalog.json)
-- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@lancasteragentic.com`)
+- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@universalmcp.app`)
 
 ---
 
@@ -53,6 +54,15 @@ Every single software tool in this vertical is organized into fast-loading `40-8
 | **Part 005** | 252 | `Bukza` to `Noctessa` | 60.6 KB | [Browse 252 Tools](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/stacks/part-005.md) |
 | **Part 006** | 254 | `Norly` to `Plate Pro` | 60.6 KB | [Browse 254 Tools](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/stacks/part-006.md) |
 | **Part 007** | 193 | `CircleSquare Club Software` to `Beds24 Payment Processing` | 49.1 KB | [Browse 193 Tools](https://github.com/LancasterAgentic/hospitality-events-mcp-servers/blob/main/stacks/part-007.md) |
+
+## Security, Privacy & Governance
+
+- **Operator / Legal Entity:** Lancaster Agentic LLC (`support@universalmcp.app`)
+- **Security Architecture & Controls:** [https://universalmcp.app/security](https://universalmcp.app/security)
+- **Data Processing Addendum (DPA):** [https://universalmcp.app/dpa](https://universalmcp.app/dpa)
+- **Subprocessors List:** [https://universalmcp.app/subprocessors](https://universalmcp.app/subprocessors)
+- **Privacy Policy & Terms:** [Privacy](https://universalmcp.app/privacy) | [Terms](https://universalmcp.app/terms)
+- **Stateless Pass-Through:** Per-person, per-area Off / Read-Only / Read & Write permissions, envelope-encrypted OAuth/API credentials, zero stored business records, and zero AI model training.
 
 ---
 
